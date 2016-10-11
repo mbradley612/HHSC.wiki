@@ -23,9 +23,9 @@ https://www.howtoforge.com/tutorial/install-lighttpd-with-php-fpm-and-mysql-on-d
 
 5. Download and install the following files from the weewx/user folder in this repository
 
-weewx.conf => /etc/weewx/weewx.conf
-livefeed.py => /usr/share/weewx/user/livefeed.py
-skin.conf => /etc/weewx/skins/Standard/skin.conf
-data.xml.tmpl => /etc/weewx/skins/Standard/data.xml.tmpl
-weewx.service => /lib/systemd/system/weewx.service
+weewx.conf => /etc/weewx/weewx.conf  
+livefeed.py => /usr/share/weewx/user/livefeed.py  
+skin.conf => /etc/weewx/skins/Standard/skin.conf  
+data.xml.tmpl => /etc/weewx/skins/Standard/data.xml.tmpl  
+weewx.service => /lib/systemd/system/weewx.service  
 
