@@ -10,7 +10,7 @@ To build a new install:
 
 * Install the following debian modules
 
-    sudo apt-get update
+    sudo apt-get update  
     sudo apt-get install php5-fpm php5-memcached php5 rsync memcached python-memcache lighttpd
 
 * Configure lighttpd to work with PHP and FPM, see
